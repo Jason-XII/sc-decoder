@@ -15,7 +15,6 @@ Usage:
 import struct
 import os
 import sys
-import io
 from PIL import Image
 import numpy as np
 
