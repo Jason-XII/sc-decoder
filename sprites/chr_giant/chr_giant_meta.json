@@ -1,0 +1,151 @@
+{
+  "animations": {
+    "idle_blue": {
+      "action": "idle",
+      "team": "blue",
+      "frames_per_dir": 35,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 127,
+      "cell_height": 136,
+      "anchor_x": 65,
+      "anchor_y": 94,
+      "frame_rate": 30,
+      "sheet": "chr_giant_idle_blue.png"
+    },
+    "idle_red": {
+      "action": "idle",
+      "team": "red",
+      "frames_per_dir": 35,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 127,
+      "cell_height": 136,
+      "anchor_x": 65,
+      "anchor_y": 94,
+      "frame_rate": 30,
+      "sheet": "chr_giant_idle_red.png"
+    },
+    "run_blue": {
+      "action": "run",
+      "team": "blue",
+      "frames_per_dir": 30,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 146,
+      "cell_height": 140,
+      "anchor_x": 73,
+      "anchor_y": 95,
+      "frame_rate": 30,
+      "sheet": "chr_giant_run_blue.png"
+    },
+    "run_red": {
+      "action": "run",
+      "team": "red",
+      "frames_per_dir": 30,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 146,
+      "cell_height": 140,
+      "anchor_x": 73,
+      "anchor_y": 95,
+      "frame_rate": 30,
+      "sheet": "chr_giant_run_red.png"
+    },
+    "attack_blue": {
+      "action": "attack",
+      "team": "blue",
+      "frames_per_dir": 28,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 208,
+      "cell_height": 181,
+      "anchor_x": 98,
+      "anchor_y": 114,
+      "frame_rate": 30,
+      "sheet": "chr_giant_attack_blue.png"
+    },
+    "attack_red": {
+      "action": "attack",
+      "team": "red",
+      "frames_per_dir": 28,
+      "num_directions": 9,
+      "direction_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "cell_width": 209,
+      "cell_height": 184,
+      "anchor_x": 99,
+      "anchor_y": 116,
+      "frame_rate": 30,
+      "sheet": "chr_giant_attack_red.png"
+    }
+  },
+  "sheets": [
+    "chr_giant_idle_blue.png",
+    "chr_giant_idle_red.png",
+    "chr_giant_run_blue.png",
+    "chr_giant_run_red.png",
+    "chr_giant_attack_blue.png",
+    "chr_giant_attack_red.png"
+  ],
+  "char_id": "chr_giant"
+}
